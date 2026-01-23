@@ -22,6 +22,8 @@ I'm a **Web Developer beginner** passionate about building clean, responsive, an
 
 Currently diving deep into **frontend and backend fundamentals** while building practical projects to strengthen my skills.
 
+Also on Job hunt!!!
+
 <table align="center" bgcolor="#0D1117" style="border: 2px solid #ff0000; border-radius: 16px; overflow: hidden;">
 <tr>
 <td style="border: none; padding: 30px;">
